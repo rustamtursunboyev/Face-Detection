@@ -2,4 +2,32 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <color name="palette_void_dark">#10221F</color>
+    <color name="palette_forest_deep">#1D4840</color>
+    <color name="palette_jade_mid">#39786B</color>
+    <color name="palette_sage_soft">#79A99A</color>
+    <color name="palette_mint_pale">#B7D3C6</color>
+    <color name="palette_mist_cream">#E7F0E9</color>
+
+    <color name="md_theme_primary">@color/palette_forest_deep</color>
+    <color name="md_theme_onPrimary">@color/palette_mist_cream</color>
+    <color name="md_theme_primaryContainer">@color/palette_mint_pale</color>
+    <color name="md_theme_onPrimaryContainer">@color/palette_void_dark</color>
+
+    <color name="md_theme_secondary">@color/palette_jade_mid</color>
+    <color name="md_theme_onSecondary">#FFFFFF</color>
+    <color name="md_theme_secondaryContainer">#D5E6DD</color>
+    <color name="md_theme_onSecondaryContainer">@color/palette_void_dark</color>
+
+    <color name="md_theme_tertiary">@color/palette_sage_soft</color>
+    <color name="md_theme_background">@color/palette_mist_cream</color>
+    <color name="md_theme_surface">@color/palette_mist_cream</color>
+    <color name="md_theme_surfaceCard">#F4F8F5</color>
+    <color name="md_theme_surfaceVariant">#DCE8E1</color>
+    <color name="md_theme_onSurface">@color/palette_void_dark</color>
+    <color name="md_theme_onSurfaceVariant">@color/palette_forest_deep</color>
+    <color name="md_theme_outline">@color/palette_mint_pale</color>
+
+    <color name="error_red">#BA1A1A</color>
 </resources>

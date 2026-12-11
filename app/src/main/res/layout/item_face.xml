@@ -5,29 +5,54 @@
     android:layout_height="wrap_content"
     android:gravity="center_vertical"
     android:orientation="horizontal"
-    android:paddingVertical="6dp">
+    android:paddingVertical="8dp">
 
-    <TextView
-        android:id="@+id/tvName"
-        android:layout_width="64dp"
-        android:layout_height="wrap_content"
-        android:textColor="?attr/colorOnSurfaceVariant" />
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivFaceCrop"
+        android:layout_width="44dp"
+        android:layout_height="44dp"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/ShapeAppearance.FaceThumb"
+        app:strokeColor="?attr/colorOutline"
+        app:strokeWidth="1dp" />
 
-    <com.google.android.material.progressindicator.LinearProgressIndicator
-        android:id="@+id/progressConf"
+    <LinearLayout
         android:layout_width="0dp"
         android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
         android:layout_weight="1"
-        android:max="100"
-        app:trackColor="?attr/colorSurfaceVariant"
-        app:trackCornerRadius="4dp"
-        app:trackThickness="8dp" />
+        android:orientation="vertical">
 
-    <TextView
-        android:id="@+id/tvPercent"
-        android:layout_width="52dp"
-        android:layout_height="wrap_content"
-        android:gravity="end"
-        android:textColor="?attr/colorOnSurface"
-        android:textStyle="bold" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textColor="?attr/colorOnSurface"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvPercent"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="?attr/colorSecondary"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <com.google.android.material.progressindicator.LinearProgressIndicator
+            android:id="@+id/progressConf"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
+            android:max="100"
+            app:indicatorColor="?attr/colorSecondary"
+            app:trackColor="?attr/colorSurfaceVariant"
+            app:trackCornerRadius="4dp"
+            app:trackThickness="8dp" />
+    </LinearLayout>
 </LinearLayout>
